@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Lemor T. Oquias</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="#home" class="logo">Lemor<span>.</span></a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="main-intro">
+                    <h2>Welcome<br> To My <br>Webpage</h2>
+                    <p>There is no one who loves pain itself, who seeks after it and wants to have it, <br>simply because it is pain...</p>
+                    <a href="#projects" class="btn-primary">MY WORKS</a>
+                </div>
+                <div class="main-quotes">
+                    <p>THINK BIG. TRUST YOURSELF AND MAKE IT HAPPEN. <br><br></p>
+                    <p>"The one who falls and gets<br> up is stronger than the one who never tried. Do not fear failure <br>but rather fear not trying." <br><br> -Roy T. Bennett</p>
+                </div>
+            </div>
+        </section>
+        <hr class="start">
+    </main>
+
+    <section id="about" class="about">
+        <div class="content1">
+            <img src="myProfile.jpg" alt="My Portrait">
+            <div class="text">
+                <h2>About Me</h2>
+                <h5>Developer & Designer</h5>
+                <p>Hi!, Welcome to my humble home!. I am Lemor currently studying at Pamantasan ng Lungsod ng Muntinlupa. 
+                    I am a rookie Web developer making my way on becoming a Full Stack Web Developer.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-more">
+        <div class="content2">
+            <div class="hobbies">
+                <h5>Hobbies:</h5>
+                <ul>
+                    <li>Table Tennis</li>
+                    <li>Exercise</li>
+                    <li>Guitar</li>
+                    <li>Listening to music</li>
+                    <li>Games with friends</li>
+                    <li>Pets</li>
+                </ul>
+            </div>
+            <div class="skill-set">
+                <h5>Skills I Possess:</h5>
+                <p>HTML</p>
+                <div class="skill-container">
+                    <div class="skill html"></div>
+                </div>
+                <p>CSS</p>
+                <div class="skill-container">
+                    <div class="skill css"></div>
+                </div>
+                <p>JAVASCRIPT</p>
+                <div class="skill-container">
+                    <div class="skill js"></div>
+                </div>
+                <p>PHP</p>
+                <div class="skill-container">
+                    <div class="skill php"></div>
+                </div>
+                <p>C++</p>
+                <div class="skill-container">
+                    <div class="skill cpp"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr class="end">
+
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <h2>My Projects</h2>
+            <p>A selection of my recent work</p>
+        </div>
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">💻</div>
+                </div>
+                <div class="project-info">
+                    <h3>E-Commerce Website</h3>
+                    <p>A fully functional online store with cart, checkout, and user authentication built with HTML, CSS, and JavaScript.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="#" class="project-link">View Project</a>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">🎮</div>
+                </div>
+                <div class="project-info">
+                    <h3>Task Management App</h3>
+                    <p>A productivity app to organize tasks with drag-and-drop functionality and local storage persistence.</p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <a href="#" class="project-link">View Project</a>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">📱</div>
+                </div>
+                <div class="project-info">
+                    <h3>Weather Dashboard</h3>
+                    <p>Real-time weather application with location-based forecasts and interactive charts using a public API.</p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">API</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <a href="#" class="project-link">View Project</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+            <a href="mailto:lemor.oquias@example.com" class="btn-primary">Say Hello</a>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="GitHub">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Email">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2024 General Lemor T. Oquias. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
